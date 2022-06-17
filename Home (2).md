@@ -79,7 +79,7 @@ instructions to do that are here: [[Configuring the NIMPlus]].
 Wiki syntax
 [**Here**](https://cdcvs.fnal.gov/redmine/projects/fermi-redmine/wiki/RedmineWikiFormatting)  
 OTSDAQ Project
-[**Here**](https://cdcvs.fnal.gov/redmine/projects/otsdaq)  
+[**Here**](https://github.com/art-daq/otsdaq)  
 Instructions for setting up main version of OTSDAQ using MRB:
 [**Off-the-Shelf
-DAQ**](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki/Instructions_for_using_MRB_with_OTSDAQ)
+DAQ**](https://github.com/art-daq/otsdaq/wiki/Instructions_for_using_MRB_with_OTSDAQ)

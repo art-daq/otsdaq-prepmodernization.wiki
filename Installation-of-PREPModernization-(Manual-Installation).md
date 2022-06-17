@@ -10,7 +10,7 @@ for your OTSDAQ Install**
 
 If you want to setup OTSDAQ on your own linux environment and/or
 customize it more to your use case, use the instructions listed
-[**here**](https://cdcvs.fnal.gov/redmine/projects/otsdaq/wiki) for
+[**here**](https://github.com/art-daq/otsdaq/wiki) for
 installing the core OTS-DAQ packages. **This must be done first!** Once
 the OTSDAQ core dependencies are set up, the PREP Modernization
 repository can be installed.
@@ -33,12 +33,12 @@ the repository doing the following assuming you have valid kerberos
 credentials,
 
     cd $MRB_SOURCE # this is the 'srcs' directory that will be set in the course of setting up OTS-DAQ
-    mrb gitCheckout -d otsdaq_prepmodernization ssh://p-prepmodernization@cdcvs.fnal.gov/cvs/projects/prepmodernization
+    mrb gitCheckout -d otsdaq_prepmodernization https://github.com/art-daq/otsdaq_prepmodernization.git
 
 Otherwise, you can just clone the directory using the http sever,
 
     cd $MRB_SOURCE # this is the srcs directory that will be set in the course of setting up OTS-DAQ
-    mrb gitCheckout -d otsdaq_prepmodernization http://cdcvs.fnal.gov/projects/prepmodernization
+    mrb gitCheckout -d otsdaq_prepmodernization https://github.com/art-daq/otsdaq_prepmodernization.git
 
 <u>**This guide assumes that you OTSDAQ install is not a default
 installation, and therefor any commands here will have to be edited to
